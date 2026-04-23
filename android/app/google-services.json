@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "523232836535",
+    "project_id": "tdpcl-app",
+    "storage_bucket": "tdpcl-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523232836535:android:ec2eb8fe351bb8db01c632",
+        "android_client_info": {
+          "package_name": "Smart.Subsidy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAii9EaQojEAY1sZR9MKcK1W-3aiLo9JBQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523232836535:android:a23bbf89dbb4947301c632",
+        "android_client_info": {
+          "package_name": "com.example.sseap.sseap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAii9EaQojEAY1sZR9MKcK1W-3aiLo9JBQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
